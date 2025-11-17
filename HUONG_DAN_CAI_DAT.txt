@@ -1,0 +1,124 @@
+═══════════════════════════════════════════════════════════════
+    HƯỚNG DẪN CÀI ĐẶT VÀ SỬ DỤNG
+    BANK MANAGEMENT SYSTEM v1.0.0
+═══════════════════════════════════════════════════════════════
+
+YÊU CẦU HỆ THỐNG
+───────────────────────────────────────────────────────────────
+- Hệ điều hành: Windows 7/8/10/11, Linux, hoặc macOS
+- Java: Phiên bản 11 hoặc cao hơn (Java 11+)
+- RAM: Tối thiểu 512MB
+- Dung lượng ổ cứng: ~50MB
+
+CÀI ĐẶT JAVA (Nếu chưa có)
+───────────────────────────────────────────────────────────────
+1. Kiểm tra Java đã cài đặt chưa:
+   - Mở Command Prompt (Windows) hoặc Terminal (Linux/Mac)
+   - Gõ: java -version
+   - Nếu hiển thị phiên bản Java (ví dụ: java version "11.0.x") 
+     → Bạn đã có Java, bỏ qua bước này
+
+2. Nếu chưa có Java:
+   - Windows: Tải từ https://www.oracle.com/java/technologies/downloads/
+   - Linux: sudo apt-get install openjdk-11-jdk (Ubuntu/Debian)
+   - macOS: brew install openjdk@11
+
+CÁCH CHẠY ỨNG DỤNG
+───────────────────────────────────────────────────────────────
+
+CÁCH 1: Sử dụng file START.bat (Windows) - KHUYẾN NGHỊ
+───────────────────────────────────────────────────────────────
+1. Double-click vào file: START.bat
+2. Ứng dụng sẽ tự động khởi động
+
+CÁCH 2: Sử dụng file start.sh (Linux/Mac)
+───────────────────────────────────────────────────────────────
+1. Mở Terminal
+2. Chạy lệnh: chmod +x start.sh
+3. Chạy lệnh: ./start.sh
+
+CÁCH 3: Chạy trực tiếp bằng Java
+───────────────────────────────────────────────────────────────
+1. Mở Command Prompt (Windows) hoặc Terminal (Linux/Mac)
+2. Chuyển đến thư mục chứa file JAR
+3. Chạy lệnh: java -jar Bank-Management-System.jar
+
+TÀI KHOẢN MẶC ĐỊNH
+───────────────────────────────────────────────────────────────
+
+ADMIN (Quản trị viên):
+  Username: admin
+  Password: admin123
+  Quyền: Quản lý toàn bộ hệ thống
+
+USER (Người dùng):
+  Username: user
+  Password: user123
+  Quyền: Quản lý tài khoản cá nhân
+
+LƯU Ý BẢO MẬT:
+- Đây là tài khoản mẫu cho mục đích demo
+- Vui lòng đổi mật khẩu ngay sau lần đăng nhập đầu tiên
+- Trong môi trường thực tế, cần xóa các tài khoản mẫu này
+
+CƠ SỞ DỮ LIỆU
+───────────────────────────────────────────────────────────────
+- Database được tạo tự động khi chạy lần đầu
+- File database: bank.db (SQLite)
+- Vị trí: Cùng thư mục với file JAR
+- Database sẽ tự động khởi tạo với dữ liệu mẫu
+
+CÁCH SỬ DỤNG
+───────────────────────────────────────────────────────────────
+
+1. ĐĂNG NHẬP
+   - Mở ứng dụng
+   - Nhập Username và Password
+   - (Tùy chọn) Click "Request OTP" để yêu cầu mã OTP
+   - Nhập OTP nếu đã yêu cầu (kiểm tra console để xem mã)
+   - Click "Login"
+
+2. USER DASHBOARD (Người dùng)
+   - Create Account: Tạo tài khoản mới
+   - Deposit: Nạp tiền
+   - Withdraw: Rút tiền
+   - Transfer: Chuyển khoản
+   - Export Statement: Xuất báo cáo PDF
+   - Financial Charts: Xem biểu đồ tài chính
+   - Change Password: Đổi mật khẩu
+   - View Transactions: Xem lịch sử giao dịch
+
+3. ADMIN DASHBOARD (Quản trị viên)
+   - Users Management: Quản lý người dùng
+   - Accounts Management: Quản lý tài khoản
+   - Transactions Management: Quản lý giao dịch
+   - Export Reports: Xuất báo cáo PDF
+   - Change Password: Đổi mật khẩu
+
+XỬ LÝ SỰ CỐ
+───────────────────────────────────────────────────────────────
+
+Lỗi: "Java không được tìm thấy"
+→ Cài đặt Java 11+ và thêm vào PATH
+
+Lỗi: "Không thể kết nối database"
+→ Kiểm tra quyền ghi file trong thư mục chứa ứng dụng
+
+Lỗi: "Ứng dụng không khởi động"
+→ Kiểm tra Java version: java -version (phải >= 11)
+→ Kiểm tra file JAR có đầy đủ không
+
+Lỗi: "OutOfMemoryError"
+→ Chạy với thêm bộ nhớ: java -Xmx512m -jar Bank-Management-System.jar
+
+HỖ TRỢ
+───────────────────────────────────────────────────────────────
+Nếu gặp vấn đề, vui lòng:
+1. Kiểm tra file README.md để biết thêm chi tiết
+2. Kiểm tra log trong console để xem lỗi cụ thể
+3. Đảm bảo Java 11+ đã được cài đặt đúng cách
+
+═══════════════════════════════════════════════════════════════
+    Chúc bạn sử dụng ứng dụng hiệu quả!
+═══════════════════════════════════════════════════════════════
+

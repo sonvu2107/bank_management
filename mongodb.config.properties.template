@@ -1,0 +1,32 @@
+# MongoDB Configuration Template
+# Copy file này thành mongodb.config.properties và điền thông tin thực tế
+
+# ==============================================================================
+# OPTION 1: MongoDB Atlas (Cloud - Khuyến nghị)
+# ==============================================================================
+# Uncomment và thay thế các giá trị <> bằng thông tin thực tế từ MongoDB Atlas
+# mongodb.uri=mongodb+srv://<username>:<password>@<cluster>.mongodb.net/bankdb?retryWrites=true&w=majority
+
+# Ví dụ:
+# mongodb.uri=mongodb+srv://bankuser:myPassword123@cluster0.abc123.mongodb.net/bankdb?retryWrites=true&w=majority
+
+# ==============================================================================
+# OPTION 2: MongoDB Local (Cài đặt trên máy)
+# ==============================================================================
+# Uncomment dòng dưới nếu dùng MongoDB local
+# mongodb.uri=mongodb://localhost:27017/bankdb
+
+# ==============================================================================
+# DEFAULT: Cần cấu hình connection string từ MongoDB Atlas
+# ==============================================================================
+mongodb.uri=REPLACE_WITH_YOUR_MONGODB_CONNECTION_STRING
+
+# Database name
+mongodb.database=bankdb
+
+# Connection pool settings
+mongodb.maxPoolSize=10
+mongodb.minPoolSize=2
+mongodb.maxIdleTimeMS=60000
+mongodb.maxLifeTimeMS=300000
+

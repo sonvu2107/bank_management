@@ -1,0 +1,52 @@
+═══════════════════════════════════════════════════════════════
+    TÓM TẮT: CÁCH ĐÓNG GÓI VÀ CHO NGƯỜI KHÁC DÙNG
+═══════════════════════════════════════════════════════════════
+
+BƯỚC 1: ĐÓNG GÓI ỨNG DỤNG
+───────────────────────────────────────────────────────────────
+Double-click vào file: package.bat
+
+Hoặc chạy lệnh:
+  package.bat
+
+Kết quả:
+  - Thư mục: Bank-Management-System-v1.0.0/
+  - File ZIP: Bank-Management-System-v1.0.0.zip
+
+BƯỚC 2: CHIA SẺ
+───────────────────────────────────────────────────────────────
+Chia sẻ file ZIP hoặc thư mục Bank-Management-System-v1.0.0/
+
+Có thể upload lên:
+  - Google Drive
+  - Dropbox
+  - OneDrive
+  - Hoặc bất kỳ dịch vụ lưu trữ nào
+
+BƯỚC 3: NGƯỜI DÙNG CẦN LÀM GÌ?
+───────────────────────────────────────────────────────────────
+1. Giải nén file ZIP (nếu có)
+2. Đảm bảo đã cài Java 11+ (chỉ cần JRE)
+3. Double-click vào START.bat (Windows)
+   Hoặc chạy: ./start.sh (Linux/Mac)
+   Hoặc chạy: java -jar Bank-Management-System.jar
+
+TRONG THƯ MỤC PHÂN PHỐI CÓ GÌ?
+───────────────────────────────────────────────────────────────
+- Bank-Management-System.jar  → File chính (đã bao gồm tất cả)
+- START.bat                   → Script chạy cho Windows
+- start.sh                    → Script chạy cho Linux/Mac
+- HUONG_DAN_CAI_DAT.txt      → Hướng dẫn cài đặt
+- README.md                   → Tài liệu kỹ thuật
+
+LƯU Ý QUAN TRỌNG
+───────────────────────────────────────────────────────────────
+- Người dùng CHỈ CẦN Java 11+ (JRE), không cần Maven
+- File JAR là "fat JAR" - đã bao gồm tất cả dependencies
+- Database sẽ tự động tạo khi chạy lần đầu
+- Mỗi người dùng sẽ có database riêng (file bank.db)
+
+═══════════════════════════════════════════════════════════════
+    Xem chi tiết trong: HUONG_DAN_PHAN_PHOI.txt
+═══════════════════════════════════════════════════════════════
+

@@ -1,0 +1,113 @@
+================================================================================
+           HƯỚNG DẪN SỬ DỤNG BANK MANAGEMENT SYSTEM
+================================================================================
+
+CÁCH CHẠY ỨNG DỤNG:
+==================
+
+CÁCH 1: Quick Start (Khuyến nghị - Tự động kiểm tra và build nếu cần)
+---------------------------------------------------------------------
+1. Double-click vào file: QUICK_START.bat
+2. File này sẽ tự động:
+   - Kiểm tra Java đã cài đặt chưa
+   - Kiểm tra JAR file đã build chưa
+   - Tự động build nếu chưa có JAR
+   - Chạy ứng dụng
+
+CÁCH 2: Chạy trực tiếp (Nếu đã build)
+-------------------------------------
+1. Double-click vào file: run.bat
+2. Lưu ý: Phải chạy từ thư mục project (thư mục chứa pom.xml)
+
+CÁCH 3: Build và chạy tự động
+-----------------------------
+1. Double-click vào file: build-and-run.bat
+2. File này sẽ tự động build project và chạy ứng dụng
+
+CÁCH 4: Build riêng, chạy riêng
+--------------------------------
+1. Double-click vào file: build.bat (để build project)
+2. Sau khi build xong, double-click vào file: run.bat (để chạy)
+
+LƯU Ý QUAN TRỌNG:
+================
+- Tất cả file .bat phải được chạy từ thư mục project (thư mục chứa pom.xml)
+- Không chạy từ thư mục khác (như C:\Users\ADMIN)
+- Double-click trực tiếp vào file .bat trong thư mục project
+
+YÊU CẦU HỆ THỐNG:
+================
+- Java 11 hoặc cao hơn (BẮT BUỘC)
+- Maven 3.6+ (chỉ cần khi build lần đầu)
+
+KIỂM TRA JAVA ĐÃ CÀI ĐẶT:
+========================
+Mở Command Prompt và chạy: java -version
+
+Nếu hiển thị version Java, bạn đã cài đặt thành công.
+Nếu không, tải Java tại: https://www.oracle.com/java/technologies/downloads/
+
+TÀI KHOẢN MẶC ĐỊNH:
+===================
+
+Admin:
+  Username: admin
+  Password: admin123
+  Role: ADMIN
+
+User:
+  Username: user
+  Password: user123
+  Role: USER
+
+CÁCH SỬ DỤNG:
+============
+
+1. Đăng nhập:
+   - Nhập username và password
+   - (Tùy chọn) Click "Request OTP" để yêu cầu OTP code
+   - Nhập OTP nếu đã yêu cầu
+   - Click "Login"
+
+2. User Dashboard:
+   - Create Account: Tạo tài khoản mới
+   - Deposit: Nạp tiền
+   - Withdraw: Rút tiền
+   - Transfer: Chuyển khoản
+   - Export Statement: Xuất báo cáo PDF
+   - Change Password: Đổi mật khẩu
+   - View Transactions: Xem lịch sử giao dịch
+
+3. Admin Dashboard:
+   - Users Management: Quản lý users
+   - Accounts Management: Xem tất cả tài khoản
+   - Transactions Management: Xem tất cả giao dịch
+   - Export Reports: Xuất báo cáo PDF
+   - Change Password: Đổi mật khẩu
+
+LƯU Ý:
+======
+- Database SQLite sẽ được tự động tạo tại file bank.db trong thư mục project
+- OTP được in ra console (giả lập). Trong production cần tích hợp SMS/Email
+- Lãi suất được tính tự động hàng ngày
+
+TROUBLESHOOTING:
+===============
+
+Lỗi: "Java không được tìm thấy"
+- Cài đặt Java 11+ và thêm vào PATH
+- Tải tại: https://www.oracle.com/java/technologies/downloads/
+
+Lỗi: "JAR file không tìm thấy"
+- Chạy build.bat hoặc build-and-run.bat để build project
+
+Lỗi: "Maven không được tìm thấy"
+- Chỉ cần Maven khi build project
+- Nếu đã có JAR file, không cần Maven để chạy
+
+Lỗi: "Database connection failed"
+- Kiểm tra quyền ghi trong thư mục project
+- Xóa file bank.db và chạy lại để tạo database mới
+
+================================================================================
+

@@ -1,0 +1,120 @@
+═══════════════════════════════════════════════════════════════
+    HƯỚNG DẪN ĐÓNG GÓI VÀ PHÂN PHỐI
+    BANK MANAGEMENT SYSTEM
+═══════════════════════════════════════════════════════════════
+
+CÁCH ĐÓNG GÓI ỨNG DỤNG
+───────────────────────────────────────────────────────────────
+
+BƯỚC 1: Đảm bảo đã cài đặt
+   - Java 11+ (JDK)
+   - Maven 3.6+
+
+BƯỚC 2: Chạy script đóng gói
+   Windows: Double-click vào file: package.bat
+   Hoặc chạy lệnh: package.bat
+
+BƯỚC 3: Kiểm tra kết quả
+   Sau khi chạy xong, bạn sẽ có:
+   - Thư mục: Bank-Management-System-v1.0.0/
+   - File ZIP: Bank-Management-System-v1.0.0.zip
+
+CẤU TRÚC THƯ MỤC PHÂN PHỐI
+───────────────────────────────────────────────────────────────
+
+Bank-Management-System-v1.0.0/
+│
+├── Bank-Management-System.jar    (File JAR chính - đã bao gồm tất cả dependencies)
+├── START.bat                      (Script chạy cho Windows)
+├── start.sh                       (Script chạy cho Linux/Mac)
+├── HUONG_DAN_CAI_DAT.txt         (Hướng dẫn cài đặt cho người dùng)
+└── README.md                      (Tài liệu kỹ thuật)
+
+CÁCH PHÂN PHỐI
+───────────────────────────────────────────────────────────────
+
+CÁCH 1: Chia sẻ file ZIP (KHUYẾN NGHỊ)
+───────────────────────────────────────────────────────────────
+1. File ZIP: Bank-Management-System-v1.0.0.zip
+2. Upload lên:
+   - Google Drive
+   - Dropbox
+   - OneDrive
+   - Hoặc bất kỳ dịch vụ lưu trữ nào
+3. Chia sẻ link với người dùng
+
+CÁCH 2: Chia sẻ thư mục trực tiếp
+───────────────────────────────────────────────────────────────
+1. Copy thư mục: Bank-Management-System-v1.0.0/
+2. Chia sẻ qua:
+   - USB drive
+   - Network share
+   - Email (nếu kích thước cho phép)
+
+CÁCH 3: Tạo installer (Nâng cao)
+───────────────────────────────────────────────────────────────
+Có thể sử dụng các công cụ như:
+- Inno Setup (Windows)
+- NSIS (Windows)
+- Install4j (Cross-platform)
+- jpackage (Java 14+) - Tạo native installer
+
+LƯU Ý KHI PHÂN PHỐI
+───────────────────────────────────────────────────────────────
+
+1. KÍCH THƯỚC FILE
+   - File JAR thường khoảng 15-30MB (đã bao gồm dependencies)
+   - File ZIP sẽ nhỏ hơn một chút do nén
+
+2. YÊU CẦU NGƯỜI DÙNG
+   - Java 11+ (chỉ cần JRE, không cần JDK)
+   - Không cần Maven
+   - Không cần cài đặt gì thêm
+
+3. BẢO MẬT
+   - File JAR là "fat JAR" chứa tất cả dependencies
+   - Database sẽ được tạo tự động khi chạy lần đầu
+   - Mỗi người dùng sẽ có database riêng (file bank.db)
+
+4. TÀI KHOẢN MẶC ĐỊNH
+   - Admin: admin/admin123
+   - User: user/user123
+   - Khuyến nghị: Yêu cầu người dùng đổi mật khẩu ngay
+
+5. HỖ TRỢ ĐA NỀN TẢNG
+   - Windows: Sử dụng START.bat
+   - Linux/Mac: Sử dụng start.sh
+   - Hoặc chạy trực tiếp: java -jar Bank-Management-System.jar
+
+CHECKLIST TRƯỚC KHI PHÂN PHỐI
+───────────────────────────────────────────────────────────────
+
+□ Đã test chạy file JAR trên máy khác (không có Maven)
+□ Đã kiểm tra tất cả dependencies đã được đóng gói
+□ Đã tạo file hướng dẫn cài đặt (HUONG_DAN_CAI_DAT.txt)
+□ Đã test trên Windows
+□ Đã test trên Linux (nếu có)
+□ Đã test trên Mac (nếu có)
+□ Đã xóa dữ liệu test nhạy cảm (nếu có)
+□ Đã kiểm tra kích thước file hợp lý
+
+TROUBLESHOOTING
+───────────────────────────────────────────────────────────────
+
+Vấn đề: File JAR quá lớn
+→ Đây là bình thường vì đã bao gồm tất cả dependencies
+→ Có thể tối ưu bằng cách loại bỏ dependencies không cần thiết
+
+Vấn đề: Người dùng không chạy được
+→ Kiểm tra Java version: java -version (phải >= 11)
+→ Kiểm tra file JAR có đầy đủ không
+→ Kiểm tra quyền thực thi (Linux/Mac)
+
+Vấn đề: Database không tạo được
+→ Kiểm tra quyền ghi file trong thư mục chứa JAR
+→ Đảm bảo có đủ dung lượng ổ cứng
+
+═══════════════════════════════════════════════════════════════
+    Chúc bạn đóng gói và phân phối thành công!
+═══════════════════════════════════════════════════════════════
+
